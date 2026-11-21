@@ -2,3 +2,24 @@
 
 One line per lead: what it is, where it is (a link), when it was checked, and its status
 (`new` / `tried, worked` / `tried, did not work` / `not for us`). Only /gr edits this file.
+
+Last swept: 2026-11-21 (FULL, first pass, by /gr in /lanes:fullscan). The project name does not say which game, so both Prototype (2009) and Prototype 2 (2012) are covered. PCGamingWiki was read through its API (verified); Nexus lines are `[reported]` (403).
+
+## Prototype (2009)
+- PCGamingWiki: Titanium engine, D3D9, 32-bit exe only; retail SecuROM, Steam version no DRM listed; 500 FPS cap but the game updates at 66.666 FPS internally (frame doubling, mouse breaks above 60, vehicle hijacks fail above 144); FOV only by hex-editing prototypeenginef.dll, offsets changed by the 2025 patch; no VR or stereo listed - https://www.pcgamingwiki.com/wiki/Prototype - checked 2026-11-21 - new - [verified 2026-11-21]
+- PrototypeFix (ASI + ini): FPS / tick-rate unlock, custom resolution, DirectInput fix; reportedly broken by the 29 Sep 2025 Steam update; no public source found - https://www.nexusmods.com/prototype/mods/52 - checked 2026-11-21 - new - [reported]
+- RCF archives unpack with a Scarface RCF extractor (from a mod's install guide) - https://www.nexusmods.com/prototype/mods/103?tab=docs - checked 2026-11-21 - new - [reported]
+- HelixMod 3D Vision fix by Chiz (2012-03-01): HUD and crosshair to depth only - https://helixmod.blogspot.com/2012/03/prototype.html - checked 2026-11-21 - new - [verified 2026-11-21]
+
+## Prototype 2 (2012)
+- PCGamingWiki: Titanium 2.0, D3D 9.0c, 32-bit; internal 60 FPS lock with duplicated frames; mouse acceleration tied to frame rate; FOV hackable; VR not covered - https://www.pcgamingwiki.com/wiki/Prototype_2 - checked 2026-11-21 - new - [verified 2026-11-21]
+- Prototype2Fix: FOV offset, loose files override the RCF archives, tick-rate removal; not fully updated for the 2025 patch - https://www.nexusmods.com/prototype2/mods/42 - checked 2026-11-21 - new - [reported]
+- FOV fix (ultrawide) - https://community.pcgamingwiki.com/files/file/1542-prototype-2-fov-fix/ - checked 2026-11-21 - new - [reported]
+- Command-line arguments and a debug menu, by Gibbed - https://blog.gib.me/2012/07/24/prototype-2-command-line-arguments/ and https://blog.gib.me/2012/08/01/prototype-2-debug-menu-v1/ - checked 2026-11-21 - new - [reported]
+- HelixMod 3D Vision fix by HeliX (2013-02-20): shadows, lights, reflections, HUD fixed; users report 15-25 FPS in 3D (CPU-bound) - https://helixmod.blogspot.com/2013/02/prototype-2-3d-vision-fix.html - checked 2026-11-21 - new - [verified 2026-11-21]
+
+## Searched, nothing found (2026-11-21)
+VorpX (neither game on the supported list, https://www.vorpx.com/supported-games/), Luke Ross R.E.A.L., Flat2VR listing, Cheat Engine or free-camera tables, Geo-3D / 3Dmigoto, PrototypeFix source on GitHub. UEVR does not apply.
+
+## Best first step [hypothesis]
+Prototype 2 is the more workable: better fix tooling and a fuller stereo fix. Both are D3D9 32-bit, so a VR mod means wrapping D3D9 (e.g. dgVoodoo or DXVK to D3D11, then a stereo injector). Use the Helix shader fix as the map of what breaks in stereo and Prototype2Fix's FOV / tick-rate work as the camera hook. First check whether the post-2025 exe still takes these fixes.
