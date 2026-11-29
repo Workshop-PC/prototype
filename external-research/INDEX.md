@@ -3,7 +3,7 @@
 One line per lead: what it is, where it is (a link), when it was checked, and its status
 (`new` / `tried, worked` / `tried, did not work` / `not for us`). Only /gr edits this file.
 
-Last swept: 2026-11-21 (FULL, first pass, by /gr in /lanes:fullscan). The project name does not say which game, so both Prototype (2009) and Prototype 2 (2012) are covered. PCGamingWiki was read through its API (page text opened); Nexus could not be opened (403). Every web line is `[reported]`: it is what a published page says, not something we measured.
+Last swept: 2026-11-29 (CHECK-IN, by /gr in /lanes:fullscan); first FULL pass 2026-11-21. The project name does not say which game, so both Prototype (2009) and Prototype 2 (2012) are covered. PCGamingWiki was read through its API (page text opened); Nexus could not be opened (403). Every web line is `[reported]`: it is what a published page says, not something we measured.
 
 ## Prototype (2009)
 - PCGamingWiki: Titanium engine, D3D9, 32-bit exe only; retail SecuROM, Steam version no DRM listed; 500 FPS cap but the game updates at 66.666 FPS internally (frame doubling, mouse breaks above 60, vehicle hijacks fail above 144); FOV only by hex-editing prototypeenginef.dll, offsets changed by the 2025 patch; no VR or stereo listed - https://www.pcgamingwiki.com/wiki/Prototype - checked 2026-11-21 - new - [reported]
@@ -23,3 +23,7 @@ VorpX (neither game on the supported list, https://www.vorpx.com/supported-games
 
 ## Best first step [hypothesis]
 Prototype 2 is the more workable: better fix tooling and a fuller stereo fix. Both are D3D9 32-bit, so a VR mod means wrapping D3D9 (e.g. dgVoodoo or DXVK to D3D11, then a stereo injector). Use the Helix shader fix as the map of what breaks in stereo and Prototype2Fix's FOV / tick-rate work as the camera hook. First check whether the post-2025 exe still takes these fixes.
+
+## Check-in 2026-11-29
+- nothing new since 2026-11-21 for either game (checked: PCGamingWiki revision history through its API, last edit 2026-10-31; the VorpX supported-games list; web search for a Prototype VR mod, 3Dmigoto, free camera or a PrototypeFix update; GitHub search) - checked 2026-11-29 - [reported]
+- Cross-project: a third-party VR mod for another 32-bit D3D9 game (Psychonauts, 2005) uses a d3d9 proxy into a DXVK fork with an OpenXR session, the route this file's "Best first step" names; see the library inbox drop `2026-11-29-gr-dxvk-openxr-d3d9-vr-pattern.md` - checked 2026-11-29 - new - [reported]
