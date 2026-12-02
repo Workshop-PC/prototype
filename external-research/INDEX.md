@@ -3,7 +3,7 @@
 One line per lead: what it is, where it is (a link), when it was checked, and its status
 (`new` / `tried, worked` / `tried, did not work` / `not for us`). Only /gr edits this file.
 
-Last swept: 2026-11-29 (CHECK-IN, by /gr in /lanes:fullscan); first FULL pass 2026-11-21. The project name does not say which game, so both Prototype (2009) and Prototype 2 (2012) are covered. PCGamingWiki was read through its API (page text opened); Nexus could not be opened (403). Every web line is `[reported]`: it is what a published page says, not something we measured.
+Last swept: 2026-12-02 (CHECK-IN, by /gr in /lanes:fullscan); first FULL pass 2026-11-21. The project name does not say which game, so both Prototype (2009) and Prototype 2 (2012) are covered. PCGamingWiki was read through its API (page text opened); Nexus could not be opened (403). Every web line is `[reported]`: it is what a published page says, not something we measured.
 
 ## Prototype (2009)
 - PCGamingWiki: Titanium engine, D3D9, 32-bit exe only; retail SecuROM, Steam version no DRM listed; 500 FPS cap but the game updates at 66.666 FPS internally (frame doubling, mouse breaks above 60, vehicle hijacks fail above 144); FOV only by hex-editing prototypeenginef.dll, offsets changed by the 2025 patch; no VR or stereo listed - https://www.pcgamingwiki.com/wiki/Prototype - checked 2026-11-21 - new - [reported]
@@ -27,3 +27,8 @@ Prototype 2 is the more workable: better fix tooling and a fuller stereo fix. Bo
 ## Check-in 2026-11-29
 - nothing new since 2026-11-21 for either game (checked: PCGamingWiki revision history through its API, last edit 2026-10-31; the VorpX supported-games list; web search for a Prototype VR mod, 3Dmigoto, free camera or a PrototypeFix update; GitHub search) - checked 2026-11-29 - [reported]
 - Cross-project: a third-party VR mod for another 32-bit D3D9 game (Psychonauts, 2005) uses a d3d9 proxy into a DXVK fork with an OpenXR session, the route this file's "Best first step" names; see the library inbox drop `2026-11-29-gr-dxvk-openxr-d3d9-vr-pattern.md` - checked 2026-11-29 - new - [reported]
+
+## Check-in 2026-12-02
+- Field guide for Prototype 2 on macOS (CrossOver/Wine, DXVK over MoltenVK), MIT, repo created 2026-07-25 (not found on earlier passes): the current 2025-09-29 Steam build runs without the old crash fixes; PrototypeFix/Prototype2Fix 1.8b still works on the 2025 exe with only its resolution features on (crash-fix patches off; the mod targets the 2012 exe); a missing `binkw32Hooked.dll` (ASI-loader chain) kills every launch; PE timestamps tell the builds apart (`prototype2.exe` 2012 = 1334251894, 2025 = 1756404256) - https://github.com/yigit353/prototype2-crossover-macos - checked 2026-12-02 - new - [reported]. It partly answers this file's "first check whether the post-2025 exe still takes these fixes" (resolution yes; FOV and tick-rate not stated) and shows the 2025 build drawing through DXVK - [hypothesis] for Windows
+- nothing else new since 2026-11-29 (checked: PCGamingWiki revisions through its API, Prototype last edit 2026-10-31, Prototype 2 last edit 2026-06-27; web search for a Prototype / Prototype 2 VR mod; GitHub search for Prototype VR, PrototypeFix and Prototype2Fix) - checked 2026-12-02 - [reported]
+- Not cited: a GitHub repo that ships only a modified `prototype2engine.dll` (a game file, no source, no licence) - checked 2026-12-02 - not for us
